@@ -1,0 +1,124 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #090D16;
+  color: #FFFFFF;
+  font-family: Arial, sans-serif;
+  padding-bottom: 90px;
+}
+
+header {
+  padding: 25px 20px;
+  border-bottom: 1px solid #202A3B;
+}
+
+header h1 {
+  font-size: 23px;
+  letter-spacing: 2px;
+}
+
+header h1 span {
+  color: #3985FF;
+}
+
+header p {
+  color: #8290A5;
+  font-size: 9px;
+  margin-top: 6px;
+  letter-spacing: 2px;
+}
+
+main {
+  padding: 20px;
+}
+
+.hero {
+  background: linear-gradient(140deg, #172C4A, #101725 65%, #090D16);
+  border: 1px solid #263B59;
+  border-radius: 18px;
+  padding: 35px 22px;
+  margin-bottom: 30px;
+}
+
+.eyebrow {
+  color: #5DA0FF;
+  font-size: 11px;
+  letter-spacing: 3px;
+}
+
+.hero h2 {
+  font-size: 38px;
+  line-height: 1.05;
+  margin: 18px 0;
+}
+
+.hero p:not(.eyebrow) {
+  color: #AAB6C8;
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+button {
+  cursor: pointer;
+  border: 0;
+  border-radius: 8px;
+  background: #2675F5;
+  color: white;
+  padding: 13px 17px;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+section {
+  margin-bottom: 30px;
+}
+
+section h2 {
+  font-size: 18px;
+  margin-bottom: 15px;
+  letter-spacing: 1px;
+}
+
+.game {
+  background: #141D2C;
+  border: 1px solid #293951;
+  border-radius: 15px;
+  padding: 23px;
+}
+
+.game p {
+  color: #A5B3C8;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.game h3 {
+  font-size: 25px;
+  margin-bottom: 7px;
+}
+
+nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: #101725;
+  border-top: 1px solid #293951;
+  display: flex;
+  justify-content: space-around;
+  padding: 10px 2px;
+  gap: 2px;
+}
+
+nav button {
+  background: transparent;
+  color: #9BAAC0;
+  font-size: 9px;
+  padding: 10px 3px;
+  margin: 0;
+}
