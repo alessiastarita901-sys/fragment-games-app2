@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090D16">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Fragment">
+  <title>Fragment Games</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <header>
+      <h1>FRAGMENT<span> GAMES</span></h1>
+      <p>INDEPENDENT GAME DEVELOPMENT STUDIO</p>
+    </header>
+
+    <main>
+      <section class="hero">
+        <p class="eyebrow">FRAGMENT ORIGINAL</p>
+        <h2>ENTER THE<br>UNKNOWN.</h2>
+        <p>Discover our worlds, stories and upcoming games.</p>
+        <button onclick="showPage('games')">EXPLORE GAMES</button>
+      </section>
+
+      <section>
+        <h2>FEATURED GAME</h2>
+        <article class="game">
+          <p>COMING SOON</p>
+          <h3>SHATTERED MIND</h3>
+          <p>IN A SHATTERED WORLD</p>
+          <p>Enter Apokylips. Discover who Raven really is.</p>
+        </article>
+      </section>
+
+      <section id="content">
+        <h2>THE STUDIO</h2>
+        <p>Creating worlds. Building experiences.</p>
+      </section>
+    </main>
+
+    <nav>
+      <button onclick="showPage('home')">HOME</button>
+      <button onclick="showPage('games')">GAMES</button>
+      <button onclick="showPage('updates')">UPDATES</button>
+      <button onclick="showPage('community')">COMMUNITY</button>
+      <button onclick="showPage('profile')">PROFILE</button>
+    </nav>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
