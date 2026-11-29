@@ -122,3 +122,25 @@ nav button {
   padding: 10px 3px;
   margin: 0;
 }
+.app-header {
+  padding: 15px 20px 20px;
+  text-align: center;
+  border-bottom: 1px solid #202A3B;
+  background: #090D16;
+}
+
+.app-header img {
+  display: block;
+  width: 190px;
+  max-width: 75%;
+  height: auto;
+  margin: 0 auto 10px;
+  border-radius: 12px;
+}
+
+.app-header p {
+  color: #8290A5;
+  font-size: 9px;
+  letter-spacing: 2px;
+  margin-top: 8px;
+}
